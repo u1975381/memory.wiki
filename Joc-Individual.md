@@ -1,0 +1,1 @@
+En aquesta pràctica hem apres a perfeccionar el joc de memòria. He pogut fer casi tot el que em demanaven menys el ranking de puntuacions, ho he estat intentant pero no he tingut èxit. Tot el demes ha estat realitzat correctament.
